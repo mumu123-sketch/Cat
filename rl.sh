@@ -1,13 +1,11 @@
 #!/bin/bash
 
 export NCCL_IB_DISABLE=1
-# 🔥 新增这一行：防止卡在 P2P 通信错误上
 export NCCL_P2P_DISABLE=1 
-export CUDA_VISIBLE_DEVICES=1,2
+export CUDA_VISIBLE_DEVICES=3,4
 export TORCH_NCCL_HEARTBEAT_TIMEOUT_SEC=7200
 
-# 输出目录保持不变
-output_dir="./outputs/rl_industrial_beat_sft_nodiv"
+output_dir="./outputs/rl_industrial_beat_sft_novel"
 
 HF_ENDPOINT=https://hf-mirror.com accelerate launch \
     --config_file ./config/zero2_opt.yaml \
@@ -26,7 +24,7 @@ HF_ENDPOINT=https://hf-mirror.com accelerate launch \
     --category Industrial_and_Scientific \
     --sample_train False \
     --eval_step 0.0999 \
-    --reward_type sasrec \
+    --reward_type novel \
     --num_generations 8 \
     --mask_all_zero False \
     --dynamic_sampling False \
@@ -44,4 +42,5 @@ HF_ENDPOINT=https://hf-mirror.com accelerate launch \
     --save_steps 500 \
     --save_total_limit 10 \
     --load_best_model_at_end False \
-    --gradient_checkpointing True
+    --gradient_checkpointing True \
+    --resume_from_checkpoint ${output_dir}/checkpoint-3500  # 🔥 新增这一行：精准指向 3500 步的断点

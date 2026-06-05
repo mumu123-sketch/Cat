@@ -1,0 +1,282 @@
+W0502 01:04:19.170000 86260 site-packages/torch/distributed/run.py:792] 
+W0502 01:04:19.170000 86260 site-packages/torch/distributed/run.py:792] *****************************************
+W0502 01:04:19.170000 86260 site-packages/torch/distributed/run.py:792] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0502 01:04:19.170000 86260 site-packages/torch/distributed/run.py:792] *****************************************
+/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'repr' attribute with value False was provided to the `Field()` function, which has no effect in the context it was used. 'repr' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/pydantic/_internal/_generate_schema.py:2249: UnsupportedFieldAttributeWarning: The 'frozen' attribute with value True was provided to the `Field()` function, which has no effect in the context it was used. 'frozen' is field-specific metadata, and can only be attached to a model field using `Annotated` metadata or by assignment. This may have happened because an `Annotated` type alias using the `type` statement was used, or if the `Field()` function was attached to a single member of a union type.
+  warnings.warn(
+Office_Products
+Office_Products
+  0%|          | 0/38924 [00:00<?, ?it/s]  3%|▎         | 1004/38924 [00:00<00:03, 10038.72it/s]  0%|          | 0/38924 [00:00<?, ?it/s]  5%|▌         | 2008/38924 [00:00<00:03, 10037.62it/s]  3%|▎         | 1003/38924 [00:00<00:03, 10026.18it/s]  8%|▊         | 3044/38924 [00:00<00:03, 10183.85it/s]  5%|▌         | 2029/38924 [00:00<00:03, 10161.66it/s] 10%|█         | 4082/38924 [00:00<00:03, 10257.62it/s]  8%|▊         | 3065/38924 [00:00<00:03, 10250.95it/s] 13%|█▎        | 5119/38924 [00:00<00:03, 10295.91it/s] 11%|█         | 4102/38924 [00:00<00:03, 10294.03it/s] 16%|█▌        | 6156/38924 [00:00<00:03, 10319.30it/s] 13%|█▎        | 5138/38924 [00:00<00:03, 10315.80it/s] 18%|█▊        | 7192/38924 [00:00<00:03, 10331.01it/s] 16%|█▌        | 6172/38924 [00:00<00:03, 10320.53it/s] 21%|██        | 8228/38924 [00:00<00:02, 10337.56it/s] 19%|█▊        | 7205/38924 [00:00<00:03, 10220.72it/s] 24%|██▍       | 9266/38924 [00:00<00:02, 10348.36it/s] 21%|██        | 8237/38924 [00:00<00:02, 10250.65it/s] 26%|██▋       | 10301/38924 [00:01<00:02, 10348.53it/s] 24%|██▍       | 9271/38924 [00:00<00:02, 10275.38it/s] 29%|██▉       | 11336/38924 [00:01<00:02, 10348.24it/s] 26%|██▋       | 10304/38924 [00:01<00:02, 10289.14it/s] 32%|███▏      | 12371/38924 [00:01<00:02, 10348.35it/s] 29%|██▉       | 11339/38924 [00:01<00:02, 10307.53it/s] 34%|███▍      | 13406/38924 [00:01<00:02, 10343.40it/s] 32%|███▏      | 12373/38924 [00:01<00:02, 10314.88it/s] 37%|███▋      | 14441/38924 [00:01<00:02, 10338.75it/s] 34%|███▍      | 13408/38924 [00:01<00:02, 10323.03it/s] 40%|███▉      | 15475/38924 [00:01<00:02, 10245.30it/s] 37%|███▋      | 14441/38924 [00:01<00:02, 10323.13it/s] 42%|████▏     | 16505/38924 [00:01<00:02, 10258.64it/s] 40%|███▉      | 15477/38924 [00:01<00:02, 10332.67it/s] 45%|████▌     | 17536/38924 [00:01<00:02, 10273.47it/s] 42%|████▏     | 16511/38924 [00:01<00:02, 10326.79it/s] 48%|████▊     | 18569/38924 [00:01<00:01, 10289.51it/s] 45%|████▌     | 17544/38924 [00:01<00:02, 10324.48it/s] 50%|█████     | 19603/38924 [00:01<00:01, 10302.81it/s] 48%|████▊     | 18577/38924 [00:01<00:01, 10319.64it/s] 53%|█████▎    | 20638/38924 [00:02<00:01, 10314.82it/s] 50%|█████     | 19610/38924 [00:01<00:01, 10320.00it/s] 56%|█████▌    | 21673/38924 [00:02<00:01, 10322.43it/s] 53%|█████▎    | 20643/38924 [00:02<00:01, 10317.16it/s] 58%|█████▊    | 22707/38924 [00:02<00:01, 10325.10it/s] 56%|█████▌    | 21675/38924 [00:02<00:01, 10233.73it/s] 61%|██████    | 23740/38924 [00:02<00:01, 10322.94it/s] 58%|█████▊    | 22699/38924 [00:02<00:01, 10232.81it/s] 64%|██████▎   | 24773/38924 [00:02<00:01, 10322.98it/s] 61%|██████    | 23726/38924 [00:02<00:01, 10243.52it/s] 66%|██████▋   | 25806/38924 [00:02<00:01, 10324.24it/s] 64%|██████▎   | 24754/38924 [00:02<00:01, 10252.97it/s] 69%|██████▉   | 26839/38924 [00:02<00:01, 10319.95it/s] 66%|██████▌   | 25784/38924 [00:02<00:01, 10265.99it/s] 72%|███████▏  | 27872/38924 [00:02<00:01, 10209.65it/s] 69%|██████▉   | 26814/38924 [00:02<00:01, 10275.28it/s] 74%|███████▍  | 28904/38924 [00:02<00:00, 10240.36it/s] 72%|███████▏  | 27842/38924 [00:02<00:01, 10235.73it/s] 77%|███████▋  | 29937/38924 [00:02<00:00, 10264.96it/s] 74%|███████▍  | 28872/38924 [00:02<00:00, 10253.12it/s] 80%|███████▉  | 30967/38924 [00:03<00:00, 10272.60it/s] 77%|███████▋  | 29902/38924 [00:02<00:00, 10266.80it/s] 82%|████████▏ | 31997/38924 [00:03<00:00, 10278.10it/s] 79%|███████▉  | 30931/38924 [00:03<00:00, 10272.73it/s] 85%|████████▍ | 33028/38924 [00:03<00:00, 10285.67it/s] 82%|████████▏ | 31961/38924 [00:03<00:00, 10278.58it/s] 88%|████████▊ | 34059/38924 [00:03<00:00, 10292.21it/s] 85%|████████▍ | 32990/38924 [00:03<00:00, 10281.20it/s] 90%|█████████ | 35089/38924 [00:03<00:00, 10290.65it/s] 87%|████████▋ | 34021/38924 [00:03<00:00, 10287.93it/s] 93%|█████████▎| 36120/38924 [00:03<00:00, 10295.29it/s] 90%|█████████ | 35051/38924 [00:03<00:00, 10288.90it/s] 95%|█████████▌| 37152/38924 [00:03<00:00, 10300.00it/s] 93%|█████████▎| 36080/38924 [00:03<00:00, 10225.67it/s] 98%|█████████▊| 38183/38924 [00:03<00:00, 10294.57it/s] 95%|█████████▌| 37109/38924 [00:03<00:00, 10241.80it/s]100%|██████████| 38924/38924 [00:03<00:00, 10293.19it/s]
+ 98%|█████████▊| 38134/38924 [00:03<00:00, 10241.69it/s]  0%|          | 0/6366 [00:00<?, ?it/s]100%|██████████| 6366/6366 [00:00<00:00, 590062.97it/s]
+100%|██████████| 38924/38924 [00:03<00:00, 10273.81it/s]
+  0%|          | 0/6366 [00:00<?, ?it/s]100%|██████████| 6366/6366 [00:00<00:00, 591291.26it/s]
+  0%|          | 0/38924 [00:00<?, ?it/s]  4%|▍         | 1521/38924 [00:00<00:02, 15208.64it/s]  0%|          | 0/38924 [00:00<?, ?it/s]  8%|▊         | 3042/38924 [00:00<00:02, 15188.02it/s]  4%|▍         | 1540/38924 [00:00<00:02, 15392.64it/s] 12%|█▏        | 4568/38924 [00:00<00:02, 15216.08it/s]  8%|▊         | 3080/38924 [00:00<00:02, 15345.49it/s] 16%|█▌        | 6091/38924 [00:00<00:02, 15220.86it/s] 12%|█▏        | 4621/38924 [00:00<00:02, 15371.19it/s] 20%|█▉        | 7614/38924 [00:00<00:02, 15143.83it/s] 16%|█▌        | 6159/38924 [00:00<00:02, 15359.32it/s] 23%|██▎       | 9129/38924 [00:00<00:01, 15128.40it/s] 20%|█▉        | 7695/38924 [00:00<00:02, 15258.78it/s] 27%|██▋       | 10642/38924 [00:00<00:01, 14893.91it/s] 24%|██▎       | 9221/38924 [00:00<00:01, 15229.72it/s] 31%|███       | 12135/38924 [00:00<00:01, 14902.91it/s] 28%|██▊       | 10745/38924 [00:00<00:01, 15108.93it/s] 35%|███▌      | 13626/38924 [00:00<00:01, 14867.61it/s] 31%|███▏      | 12257/38924 [00:00<00:01, 15071.33it/s] 39%|███▉      | 15114/38924 [00:01<00:01, 14809.88it/s] 35%|███▌      | 13765/38924 [00:00<00:01, 15017.16it/s] 43%|████▎     | 16596/38924 [00:01<00:01, 14762.94it/s] 39%|███▉      | 15267/38924 [00:01<00:01, 14959.10it/s] 46%|████▋     | 18073/38924 [00:01<00:01, 14734.66it/s] 43%|████▎     | 16763/38924 [00:01<00:01, 14890.45it/s] 50%|█████     | 19547/38924 [00:01<00:01, 14716.49it/s] 47%|████▋     | 18253/38924 [00:01<00:01, 14877.32it/s] 54%|█████▍    | 21019/38924 [00:01<00:01, 14654.60it/s] 51%|█████     | 19741/38924 [00:01<00:01, 14842.67it/s] 58%|█████▊    | 22485/38924 [00:01<00:01, 14593.72it/s] 55%|█████▍    | 21226/38924 [00:01<00:01, 14781.67it/s] 62%|██████▏   | 23945/38924 [00:01<00:01, 14547.62it/s] 58%|█████▊    | 22705/38924 [00:01<00:01, 14716.94it/s] 65%|██████▌   | 25400/38924 [00:01<00:00, 14522.66it/s] 62%|██████▏   | 24177/38924 [00:01<00:01, 14682.28it/s] 69%|██████▉   | 26853/38924 [00:01<00:00, 14488.71it/s] 66%|██████▌   | 25646/38924 [00:01<00:00, 14485.09it/s] 73%|███████▎  | 28302/38924 [00:01<00:00, 14379.82it/s] 70%|██████▉   | 27095/38924 [00:01<00:00, 14469.82it/s] 76%|███████▋  | 29754/38924 [00:02<00:00, 14419.90it/s] 73%|███████▎  | 28543/38924 [00:01<00:00, 14376.10it/s] 80%|████████  | 31197/38924 [00:02<00:00, 14404.86it/s] 77%|███████▋  | 30009/38924 [00:02<00:00, 14458.39it/s] 84%|████████▍ | 32638/38924 [00:02<00:00, 14373.69it/s] 81%|████████  | 31456/38924 [00:02<00:00, 14440.29it/s] 88%|████████▊ | 34076/38924 [00:02<00:00, 14343.84it/s] 85%|████████▍ | 32901/38924 [00:02<00:00, 14437.42it/s] 91%|█████████ | 35511/38924 [00:02<00:00, 14311.64it/s] 88%|████████▊ | 34345/38924 [00:02<00:00, 14427.26it/s] 95%|█████████▍| 36943/38924 [00:02<00:00, 14302.45it/s] 92%|█████████▏| 35788/38924 [00:02<00:00, 14417.43it/s] 99%|█████████▊| 38374/38924 [00:02<00:00, 14290.32it/s] 96%|█████████▌| 37234/38924 [00:02<00:00, 14427.81it/s]100%|██████████| 38924/38924 [00:02<00:00, 14625.81it/s]
+  0%|          | 0/4866 [00:00<?, ?it/s] 99%|█████████▉| 38678/38924 [00:02<00:00, 14428.04it/s]100%|██████████| 38924/38924 [00:02<00:00, 14733.51it/s]
+  0%|          | 0/4866 [00:00<?, ?it/s] 21%|██        | 1024/4866 [00:00<00:00, 10236.96it/s] 21%|██        | 1027/4866 [00:00<00:00, 10262.62it/s] 42%|████▏     | 2056/4866 [00:00<00:00, 10284.74it/s] 42%|████▏     | 2054/4866 [00:00<00:00, 10263.79it/s] 63%|██████▎   | 3088/4866 [00:00<00:00, 10299.23it/s] 63%|██████▎   | 3086/4866 [00:00<00:00, 10286.28it/s] 85%|████████▍ | 4120/4866 [00:00<00:00, 10306.69it/s]100%|██████████| 4866/4866 [00:00<00:00, 10300.49it/s]
+Force extracting keys: ['prompt', 'completion']
+ 85%|████████▍ | 4119/4866 [00:00<00:00, 10302.94it/s]100%|██████████| 4866/4866 [00:00<00:00, 10297.04it/s]
+Force extracting keys: ['prompt', 'completion']
+train_dataset:  Dataset({
+    features: ['prompt', 'completion'],
+    num_rows: 84214
+})
+eval_dataset:  Dataset({
+    features: ['prompt', 'completion', 'target_category_token'],
+    num_rows: 4866
+})
+`torch_dtype` is deprecated! Use `dtype` instead!
+train_dataset:  Dataset({
+    features: ['prompt', 'completion'],
+    num_rows: 84214
+})
+eval_dataset:  Dataset({
+    features: ['prompt', 'completion', 'target_category_token'],
+    num_rows: 4866
+})
+`torch_dtype` is deprecated! Use `dtype` instead!
+item_num: 3459
+==> Loading CF weights from ./data/Amazon/cf_weights/office_sasrec.pth
+item_num: 3459
+==> Loading CF weights from ./data/Amazon/cf_weights/office_sasrec.pth
+Load item_ada_embd successfully.
+Load item_ada_embd successfully.
+W0502 01:04:36.953000 86260 site-packages/torch/distributed/elastic/agent/server/api.py:719] Received Signals.SIGINT death signal, shutting down workers
+W0502 01:04:36.954000 86260 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 86433 closing signal SIGINT
+W0502 01:04:36.955000 86260 site-packages/torch/distributed/elastic/multiprocessing/api.py:897] Sending process 86434 closing signal SIGINT
+Traceback (most recent call last):
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_inductor/compile_worker/__main__.py", line 7, in <module>
+    from torch._inductor.async_compile import pre_fork_setup
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_inductor/async_compile.py", line 14, in <module>
+Traceback (most recent call last):
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_inductor/compile_worker/__main__.py", line 7, in <module>
+    from torch._inductor.async_compile import pre_fork_setup
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_inductor/async_compile.py", line 14, in <module>
+    from torch._dynamo.device_interface import get_registered_device_interfaces
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 3, in <module>
+    from torch._dynamo.device_interface import get_registered_device_interfaces
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/__init__.py", line 3, in <module>
+    from . import convert_frame, eval_frame, resume_execution
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 33, in <module>
+    from . import convert_frame, eval_frame, resume_execution
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/convert_frame.py", line 33, in <module>
+    from torch._dynamo.symbolic_convert import TensorifyState
+    from torch._dynamo.symbolic_convert import TensorifyState
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 27, in <module>
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/symbolic_convert.py", line 30, in <module>
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/liuyuli/code-ty/4/rl_gpr.py", line 463, in <module>
+[rank0]:     Fire(train)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 135, in Fire
+[rank0]:     component_trace = _Fire(component, args, parsed_flag_args, context, name)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 468, in _Fire
+[rank0]:     component, remaining_args = _CallAndUpdateTrace(
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+[rank0]:     component = fn(*varargs, **kwargs)
+[rank0]:   File "/home/liuyuli/code-ty/4/rl_gpr.py", line 431, in train
+[rank0]:     trainer = ReReTrainer(
+[rank0]:   File "/home/liuyuli/code-ty/4/minionerec_trainer.py", line 288, in __init__
+[rank0]:     self.ref_model = create_reference_model(model)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/trl/models/modeling_base.py", line 623, in create_reference_model
+[rank0]:     ref_model = deepcopy(model)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank0]:     y = _reconstruct(x, memo, *rv)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank0]:     state = deepcopy(state, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank0]:     y = copier(x, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank0]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 153, in deepcopy
+[rank0]:     y = copier(memo)
+[rank0]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/nn/parameter.py", line 68, in __deepcopy__
+[rank0]:     self.data.clone(memory_format=torch.preserve_format), self.requires_grad
+[rank0]: KeyboardInterrupt
+    from . import config, exc, logging as torchdynamo_logging, trace_rules, variables
+    from torch._dynamo.exc import TensorifyScalarRestartAnalysis
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/trace_rules.py", line 46, in <module>
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/exc.py", line 11, in <module>
+    from .variables import (
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/variables/__init__.py", line 1, in <module>
+    from .utils import counters
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/utils.py", line 66, in <module>
+    from .base import VariableTracker
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/_dynamo/variables/base.py", line 10, in <module>
+    import torch.fx.experimental.symbolic_shapes
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/fx/experimental/symbolic_shapes.py", line 74, in <module>
+    from ..guards import GuardBuilder, install_guard
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1012, in get_code
+  File "<frozen importlib._bootstrap_external>", line 672, in _compile_bytecode
+KeyboardInterrupt
+    from torch.utils._sympy.functions import (
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/utils/_sympy/functions.py", line 18, in <module>
+    import sympy
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/sympy/__init__.py", line 257, in <module>
+    from .plotting import plot, textplot, plot_backends, plot_implicit, plot_parametric
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/sympy/plotting/__init__.py", line 1, in <module>
+    from .plot import plot_backends
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/sympy/plotting/plot.py", line 32, in <module>
+    from sympy.plotting.backends.base_backend import Plot
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/sympy/plotting/backends/base_backend.py", line 1, in <module>
+    from sympy.plotting.series import BaseSeries, GenericDataSeries
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1012, in get_code
+  File "<frozen importlib._bootstrap_external>", line 672, in _compile_bytecode
+KeyboardInterrupt
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/liuyuli/code-ty/4/rl_gpr.py", line 463, in <module>
+[rank1]:     Fire(train)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 135, in Fire
+[rank1]:     component_trace = _Fire(component, args, parsed_flag_args, context, name)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 468, in _Fire
+[rank1]:     component, remaining_args = _CallAndUpdateTrace(
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/fire/core.py", line 684, in _CallAndUpdateTrace
+[rank1]:     component = fn(*varargs, **kwargs)
+[rank1]:   File "/home/liuyuli/code-ty/4/rl_gpr.py", line 431, in train
+[rank1]:     trainer = ReReTrainer(
+[rank1]:   File "/home/liuyuli/code-ty/4/minionerec_trainer.py", line 288, in __init__
+[rank1]:     self.ref_model = create_reference_model(model)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/trl/models/modeling_base.py", line 623, in create_reference_model
+[rank1]:     ref_model = deepcopy(model)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank1]:     y = _reconstruct(x, memo, *rv)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank1]:     state = deepcopy(state, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank1]:     y = _reconstruct(x, memo, *rv)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank1]:     state = deepcopy(state, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 172, in deepcopy
+[rank1]:     y = _reconstruct(x, memo, *rv)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 271, in _reconstruct
+[rank1]:     state = deepcopy(state, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 146, in deepcopy
+[rank1]:     y = copier(x, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 231, in _deepcopy_dict
+[rank1]:     y[deepcopy(key, memo)] = deepcopy(value, memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/copy.py", line 153, in deepcopy
+[rank1]:     y = copier(memo)
+[rank1]:   File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/nn/parameter.py", line 68, in __deepcopy__
+[rank1]:     self.data.clone(memory_format=torch.preserve_format), self.requires_grad
+[rank1]: KeyboardInterrupt
+[rank0]:[W502 01:04:37.700610674 ProcessGroupNCCL.cpp:1496] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+Traceback (most recent call last):
+  File "/home/liuyuli/miniconda3/envs/minionerec/bin/accelerate", line 6, in <module>
+    sys.exit(main())
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/accelerate/commands/accelerate_cli.py", line 50, in main
+    args.func(args)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/accelerate/commands/launch.py", line 1220, in launch_command
+    deepspeed_launcher(args)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/accelerate/commands/launch.py", line 906, in deepspeed_launcher
+    distrib_run.run(args)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/run.py", line 909, in run
+    elastic_launch(
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 138, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 260, in launch_agent
+    result = agent.run()
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/elastic/metrics/api.py", line 137, in wrapper
+    result = f(*args, **kwargs)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/elastic/agent/server/api.py", line 711, in run
+    result = self._invoke_run(role)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/elastic/agent/server/api.py", line 870, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/liuyuli/miniconda3/envs/minionerec/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 84, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 86260 got signal: 2

@@ -1,0 +1,11 @@
+outputs/
+checkpoint-*/
+data/
+wandb/
+__pycache__/
+*.bin
+*.pt
+*.pth
+*.safetensors
+git_tmp/
+.ipynb_checkpoints/

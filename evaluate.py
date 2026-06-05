@@ -49,7 +49,6 @@ def main(
     length_penalty: float=0.0,
     max_new_tokens: int = 256,
     num_beams: int = 50,
-    do_sample: bool = False,
 ):
     random.seed(seed)
     set_seed(seed)
@@ -60,7 +59,12 @@ def main(
 
     load_path = model_path if model_path else base_model
     
-    model = AutoModelForCausalLM.from_pretrained(load_path, torch_dtype=torch.bfloat16, device_map="auto")
+    model = AutoModelForCausalLM.from_pretrained(
+        load_path, 
+        torch_dtype=torch.bfloat16, 
+        device_map="auto",
+        ignore_mismatched_sizes=True  # 重点：加上这一行
+    )
     print(f"✅ 成功加载模型权重: {load_path}")
     model.eval()
     with open(info_file, 'r') as f:
@@ -159,7 +163,6 @@ def main(
             num_beams=10,
             max_new_tokens=64,
             length_penalty=1.0,
-            do_sample=False,
             **kwargs,
     ):
         maxLen = max([len(_["input_ids"]) for _ in encodings])
@@ -174,15 +177,12 @@ def main(
         
         # print(f"num_beams: {num_beams}")
         generation_config = GenerationConfig(
-            do_sample=do_sample,              # 必须开启采样，否则看不到多样性
-            num_beams=num_beams,
+            do_sample=True,               # 必须开启采样，否则看不到多样性
             temperature=1.0,              # 控制随机性
             num_return_sequences=num_beams,     # 每个用户生成 10 个不同的序列
             pad_token_id=model.config.pad_token_id,
             eos_token_id=model.config.eos_token_id,
             max_new_tokens=max_new_tokens,
-            length_penalty=length_penalty,
-            early_stopping=True,
             top_k=50,                     # 限制采样范围，防止乱码
             top_p=0.9,
             **kwargs
@@ -230,7 +230,7 @@ def main(
     
     for idx, encodings in enumerate(tqdm(new_encodings)):
         # Use standard evaluation
-        output = evaluate(encodings, max_new_tokens=max_new_tokens, num_beams=num_beams, length_penalty=length_penalty,do_sample=do_sample)
+        output = evaluate(encodings, max_new_tokens=max_new_tokens, num_beams=num_beams, length_penalty=length_penalty)
         
         outputs = outputs + output
        
